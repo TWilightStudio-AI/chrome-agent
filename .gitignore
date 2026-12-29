@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Local configuration and runtime state (never commit)
+config.json
+*.local.json
+.chrome-agent/
+user-data/
+tasks/
+pool*.json
+state/
+shots/
+*.log
+*.tmp
+
+# Screenshots and browser data
+*.png
+*.jpg
+*.jpeg
+!docs/images/*.png
+
+# OS
+.DS_Store
+Thumbs.db

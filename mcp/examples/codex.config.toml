@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.chrome-agent]
+command = "chrome-agent-mcp"
+args = ["--port", "9222"]

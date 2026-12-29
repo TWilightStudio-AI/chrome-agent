@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chrome-agent": {
+      "command": "python",
+      "args": ["-m", "chrome_agent.mcp_server", "--port", "9222"],
+      "env": { "PYTHONPATH": "/path/to/chrome-agent/src" }
+    }
+  }
+}

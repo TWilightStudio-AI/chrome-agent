@@ -1,0 +1,15 @@
+{
+  "port": 9222,
+  "user_data_dir": "~/.chrome-agent/user-data",
+  "mode": "offscreen",
+  "default_profile": "Default",
+  "profiles": {
+    "main": "Default",
+    "work": { "directory": "Profile 1" },
+    "research": { "directory": "Profile 2" }
+  },
+  "window_size": [1280, 800],
+  "offscreen_point": [-7200, 0],
+  "allow_eval": true,
+  "extra_args": []
+}

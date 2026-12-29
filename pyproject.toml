@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chrome-agent"
+version = "1.1.0"
+description = "Drive a real, isolated, off-screen Google Chrome from AI agents: JSON CLI + MCP server + agent skill."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "TWilight Studio" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["chrome", "cdp", "devtools", "mcp", "ai-agent", "browser-automation", "claude-code", "codex"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Internet :: WWW/HTTP :: Browsers",
+]
+
+[project.scripts]
+chrome-agent = "chrome_agent.cli:main"
+chrome-agent-mcp = "chrome_agent.mcp_server:main"
+chrome-agent-keepalive = "chrome_agent.keepalive:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

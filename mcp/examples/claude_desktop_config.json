@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chrome-agent": {
+      "command": "chrome-agent-mcp",
+      "args": ["--port", "9222"]
+    }
+  }
+}
